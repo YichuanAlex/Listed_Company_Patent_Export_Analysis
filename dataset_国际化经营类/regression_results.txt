@@ -1,0 +1,35 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:       export_intensity   R-squared:                        0.0035
+Estimator:                   PanelOLS   R-squared (Between):              0.2405
+No. Observations:               62520   R-squared (Within):               0.0035
+Date:                Tue, Mar 03 2026   R-squared (Overall):              0.2072
+Time:                        08:53:05   Log-likelihood                 7.847e+04
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      39.670
+Entities:                        5350   P-value                           0.0000
+Avg Obs:                       11.686   Distribution:                 F(5,57165)
+Min Obs:                       1.0000                                           
+Max Obs:                       25.000   F-statistic (robust):             4.5816
+                                        P-value                           0.0004
+Time periods:                      25   Distribution:                 F(5,57165)
+Avg Obs:                       2500.8                                           
+Min Obs:                       875.00                                           
+Max Obs:                       5345.0                                           
+                                                                                
+                                Parameter Estimates                                
+===================================================================================
+                 Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+-----------------------------------------------------------------------------------
+gdp_growth_rate    -0.0165     0.0112    -1.4750     0.1402     -0.0385      0.0054
+Size                0.0039     0.0017     2.3311     0.0197      0.0006      0.0072
+FirmAge2            0.0001     0.0002     0.6119     0.5406     -0.0003      0.0006
+Lev              5.097e-06   3.18e-05     0.1603     0.8726  -5.722e-05   6.742e-05
+ROA                -0.0005     0.0004    -1.1806     0.2378     -0.0012      0.0003
+===================================================================================
+
+F-test for Poolability: 61.293
+P-value: 0.0000
+Distribution: F(5349,57165)
+
+Included effects: Entity

@@ -1,0 +1,37 @@
+=== 高效高级数据清洗日志 ===
+原始数据: /Users/jiangzixi/Downloads/上市公司分析/dataset/control_enriched.csv
+清洗后数据: /Users/jiangzixi/Downloads/上市公司分析/scripts/control_enriched_efficient_cleaned.csv
+清洗时间: 2026-03-03 16:57:48.913545
+最终数据规模: 62534 行 × 175 列
+
+执行的操作:
+- 数据加载: 成功加载 62534 行 × 127 列数据
+- 全0字段识别: applications: 100.0% 为0值
+- 全0字段识别: invention: 100.0% 为0值
+- 全0字段识别: utility: 100.0% 为0值
+- 全0字段识别: citations: 100.0% 为0值
+- 全0字段识别: patent_stock: 100.0% 为0值
+- 全0字段识别: x_leader: 100.0% 为0值
+- 全0字段识别: x_leader_imputed: 100.0% 为0值
+- 全0字段识别: patent_stock_imputed: 100.0% 为0值
+- 全0字段识别: applications_imputed: 100.0% 为0值
+- 全0字段识别: invention_imputed: 100.0% 为0值
+- 全0字段识别: utility_imputed: 100.0% 为0值
+- 全0字段识别: citations_imputed: 100.0% 为0值
+- 全0字段处理: applications: 将全0值转换为NaN
+- 全0字段处理: invention: 将全0值转换为NaN
+- 全0字段处理: utility: 将全0值转换为NaN
+- 全0字段处理: citations: 将全0值转换为NaN
+- 全0字段处理: patent_stock: 将全0值转换为NaN
+- 全0字段处理: x_leader: 将全0值转换为NaN
+- 全0字段处理: x_leader_imputed: 将全0值转换为NaN
+- 全0字段处理: patent_stock_imputed: 将全0值转换为NaN
+- 全0字段处理: applications_imputed: 将全0值转换为NaN
+- 全0字段处理: invention_imputed: 将全0值转换为NaN
+- 全0字段处理: utility_imputed: 将全0值转换为NaN
+- 全0字段处理: citations_imputed: 将全0值转换为NaN
+- 平滑拟合: foreign_revenue: 完成处理
+- 平滑拟合: domestic_revenue: 完成处理
+- 平滑拟合: foreign_profit: 完成处理
+- 平滑拟合: domestic_profit: 完成处理
+- 数据保存: 高效高级清洗后的数据已保存至: /Users/jiangzixi/Downloads/上市公司分析/scripts/control_enriched_efficient_cleaned.csv
